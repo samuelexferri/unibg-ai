@@ -8,6 +8,10 @@ Artificial Intelligence project based on the paper _PAC Identification of Many G
 
 ![alt text](https://img.shields.io/badge/Language-Italian-informational?style=for-the-badge)
 
+## Contents
+
+Project on Multi-Armed Bandits (PAC identification of good arms) for the Artificial Intelligence course: papers in `doc`, report in `doc/latex`.
+
 ## Authors
 
 ### Team
